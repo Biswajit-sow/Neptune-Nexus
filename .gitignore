@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+# Ignore backup repo
+backup-Neptune-Nexus.git/
+
+# Models (large)
+NetGuard MLTeam/models/
+*.pkl
+*.joblib
+
+NetGuard MLTeam/data/raw/
+*.csv
+
+# Logs
+*.log
+
+# Streamlit cache
+.streamlit/
+
+# Flask
+instance/
+.webassets-cache
+
+# Environment variables
+.env
+.env.local
