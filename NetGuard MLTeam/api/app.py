@@ -17,7 +17,7 @@ CORS(app)
 # 1) Model loading & inference
 # ---------------------------
 
-MODEL_DIR = "E:/NetGuard ML/models"
+MODEL_DIR = "E:/Neptune-Nexus/NetGuard MLTeam/models"
 
 def load_model():
     with open(os.path.join(MODEL_DIR, "isolation_forest_v2.pkl"), "rb") as f:
