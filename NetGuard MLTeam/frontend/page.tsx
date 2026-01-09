@@ -41,7 +41,6 @@ export default function AnomalyForm() {
     setErrorMsg('');
     setResult(null);
     try {
-      // 1) Build array in EXACT order expected by backend
       const features = FEATURE_NAMES.map(name => Number(formData[name]) || 0);
 
       const res = await fetch('http://127.0.0.1:5000/predict', {
